@@ -1,0 +1,15 @@
+{
+  "name": "dsh-rice-plugins",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH-Rice 开源免费插件社区收录清单（通过 PR 提交 YAML 配置即可收录上线）。",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "validate:github": "node scripts/validate.mjs --check-github",
+    "build": "node scripts/build-catalog.mjs"
+  }
+}

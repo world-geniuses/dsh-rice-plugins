@@ -1,0 +1,11 @@
+# 复制本模板到 plugins/<owner>/<repo>.yaml 后按需修改并提交 PR
+owner: your-github-username
+repo: your-dsh-plugin-repo
+name: your-dsh-plugin-repo
+github: https://github.com/your-github-username/your-dsh-plugin-repo
+category: tools
+description: 用一两句话清楚描述你的 DeepSeek Harness 插件功能与使用场景。
+# 如果已发布到 npm 请取消下行注释并填包名；未发布可删除该行
+# npm: your-npm-package-name
+# 如果是 monorepo 子目录插件，请填写子目录路径并将文件名命名为 <repo>--<subslug>.yaml
+# subdir: packages/your-plugin

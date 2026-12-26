@@ -1,0 +1,7 @@
+owner: Dongze502
+repo: dsh-session-to-doc
+name: session-to-doc
+github: https://github.com/Dongze502/dsh-session-to-doc
+category: session
+description: 把当前会话里的长对话按主题重组为带大纲、章节层级和可点击目录的 Markdown 文档。输入框旁点击「整理成文档」即可一键生成，也可让模型调用 session_to_doc 工具；会自动剔除 system-reminder 注入文本、按证据逐节撰写，并对长会话分段归纳，不会按时间顺序原样导出。
+npm: dsh-session-to-doc
